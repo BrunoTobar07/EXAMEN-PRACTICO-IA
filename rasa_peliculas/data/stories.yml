@@ -1,0 +1,214 @@
+version: "3.1"
+
+stories:
+
+##############################################
+# SALUDO + RECOMENDACIÓN
+##############################################
+- story: saludo_y_recomendacion
+  steps:
+    - intent: greet
+    - action: utter_greet
+    - intent: pedir_recomendacion
+    - action: utter_ask_genero
+
+- story: pedir_recomendacion_directo
+  steps:
+    - intent: pedir_recomendacion
+    - action: utter_ask_genero
+
+##############################################
+# ACCIÓN
+##############################################
+- story: recomendar_accion
+  steps:
+    - intent: pedir_recomendacion
+    - action: utter_ask_genero
+    - intent: gusto_accion
+    - action: utter_recomendar_accion
+    - action: utter_preguntar_otro_genero
+
+- story: accion_directo
+  steps:
+    - intent: gusto_accion
+    - action: utter_recomendar_accion
+    - action: utter_preguntar_otro_genero
+
+##############################################
+# COMEDIA
+##############################################
+- story: recomendar_comedia
+  steps:
+    - intent: pedir_recomendacion
+    - action: utter_ask_genero
+    - intent: gusto_comedia
+    - action: utter_recomendar_comedia
+    - action: utter_preguntar_otro_genero
+
+- story: comedia_directo
+  steps:
+    - intent: gusto_comedia
+    - action: utter_recomendar_comedia
+    - action: utter_preguntar_otro_genero
+
+##############################################
+# TERROR
+##############################################
+- story: recomendar_terror
+  steps:
+    - intent: pedir_recomendacion
+    - action: utter_ask_genero
+    - intent: gusto_terror
+    - action: utter_recomendar_terror
+    - action: utter_preguntar_otro_genero
+
+- story: terror_directo
+  steps:
+    - intent: gusto_terror
+    - action: utter_recomendar_terror
+    - action: utter_preguntar_otro_genero
+
+##############################################
+# CIENCIA FICCIÓN
+##############################################
+- story: recomendar_scifi
+  steps:
+    - intent: pedir_recomendacion
+    - action: utter_ask_genero
+    - intent: gusto_scifi
+    - action: utter_recomendar_scifi
+    - action: utter_preguntar_otro_genero
+
+- story: scifi_directo
+  steps:
+    - intent: gusto_scifi
+    - action: utter_recomendar_scifi
+    - action: utter_preguntar_otro_genero
+
+##############################################
+# DRAMA
+##############################################
+- story: recomendar_drama
+  steps:
+    - intent: pedir_recomendacion
+    - action: utter_ask_genero
+    - intent: gusto_drama
+    - action: utter_recomendar_drama
+    - action: utter_preguntar_otro_genero
+
+- story: drama_directo
+  steps:
+    - intent: gusto_drama
+    - action: utter_recomendar_drama
+    - action: utter_preguntar_otro_genero
+
+##############################################
+# ROMANCE
+##############################################
+- story: recomendar_romance
+  steps:
+    - intent: pedir_recomendacion
+    - action: utter_ask_genero
+    - intent: gusto_romance
+    - action: utter_recomendar_romance
+    - action: utter_preguntar_otro_genero
+
+- story: romance_directo
+  steps:
+    - intent: gusto_romance
+    - action: utter_recomendar_romance
+    - action: utter_preguntar_otro_genero
+
+##############################################
+# ANIME
+##############################################
+- story: recomendar_anime
+  steps:
+    - intent: pedir_recomendacion
+    - action: utter_ask_genero
+    - intent: gusto_anime
+    - action: utter_recomendar_anime
+    - action: utter_preguntar_otro_genero
+
+- story: anime_directo
+  steps:
+    - intent: gusto_anime
+    - action: utter_recomendar_anime
+    - action: utter_preguntar_otro_genero
+
+##############################################
+# FAMILIAR
+##############################################
+- story: recomendar_familiar
+  steps:
+    - intent: pedir_recomendacion
+    - action: utter_ask_genero
+    - intent: gusto_familiar
+    - action: utter_recomendar_familiar
+    - action: utter_preguntar_otro_genero
+
+- story: familiar_directo
+  steps:
+    - intent: gusto_familiar
+    - action: utter_recomendar_familiar
+    - action: utter_preguntar_otro_genero
+
+##############################################
+# FANTASIA
+##############################################
+- story: recomendar_fantasia
+  steps:
+    - intent: pedir_recomendacion
+    - action: utter_ask_genero
+    - intent: gusto_fantasia
+    - action: utter_recomendar_fantasia
+    - action: utter_preguntar_otro_genero
+
+- story: fantasia_directo
+  steps:
+    - intent: gusto_fantasia
+    - action: utter_recomendar_fantasia
+    - action: utter_preguntar_otro_genero
+
+##############################################
+# AVENTURA
+##############################################
+- story: recomendar_aventura
+  steps:
+    - intent: pedir_recomendacion
+    - action: utter_ask_genero
+    - intent: gusto_aventura
+    - action: utter_recomendar_aventura
+    - action: utter_preguntar_otro_genero
+
+- story: aventura_directo
+  steps:
+    - intent: gusto_aventura
+    - action: utter_recomendar_aventura
+    - action: utter_preguntar_otro_genero
+
+##############################################
+# RECOMENDACIÓN POR PLATAFORMA
+##############################################
+- story: recomendar_por_plataforma
+  steps:
+    - intent: pedir_por_plataforma
+    - action: utter_ask_genero
+
+##############################################
+# AGRADECER Y FIN
+##############################################
+- story: agradecer_y_despedir
+  steps:
+    - intent: agradecer
+    - action: utter_de_nada
+    - intent: goodbye
+    - action: utter_goodbye
+
+##############################################
+# SALIDA SIN RELACION (OUT OF SCOPE)
+##############################################
+- story: fuera_de_alcance
+  steps:
+    - intent: out_of_scope
+    - action: utter_out_of_scope

@@ -1,0 +1,119 @@
+version: "3.1"
+
+rules:
+
+############################################
+# SALUDO
+############################################
+- rule: responder al saludo
+  steps:
+    - intent: greet
+    - action: utter_greet
+
+############################################
+# PETICIÓN DE RECOMENDACIÓN
+############################################
+- rule: cuando pidan recomendacion, preguntar genero
+  steps:
+    - intent: pedir_recomendacion
+    - action: utter_ask_genero
+
+############################################
+# RESPUESTAS POR GÉNERO
+############################################
+
+- rule: recomendar accion
+  steps:
+    - intent: gusto_accion
+    - action: utter_recomendar_accion
+    - action: utter_preguntar_otro_genero
+
+- rule: recomendar comedia
+  steps:
+    - intent: gusto_comedia
+    - action: utter_recomendar_comedia
+    - action: utter_preguntar_otro_genero
+
+- rule: recomendar terror
+  steps:
+    - intent: gusto_terror
+    - action: utter_recomendar_terror
+    - action: utter_preguntar_otro_genero
+
+- rule: recomendar ciencia ficcion
+  steps:
+    - intent: gusto_scifi
+    - action: utter_recomendar_scifi
+    - action: utter_preguntar_otro_genero
+
+- rule: recomendar drama
+  steps:
+    - intent: gusto_drama
+    - action: utter_recomendar_drama
+    - action: utter_preguntar_otro_genero
+
+- rule: recomendar romance
+  steps:
+    - intent: gusto_romance
+    - action: utter_recomendar_romance
+    - action: utter_preguntar_otro_genero
+
+- rule: recomendar anime
+  steps:
+    - intent: gusto_anime
+    - action: utter_recomendar_anime
+    - action: utter_preguntar_otro_genero
+
+- rule: recomendar familiar
+  steps:
+    - intent: gusto_familiar
+    - action: utter_recomendar_familiar
+    - action: utter_preguntar_otro_genero
+
+- rule: recomendar fantasia
+  steps:
+    - intent: gusto_fantasia
+    - action: utter_recomendar_fantasia
+    - action: utter_preguntar_otro_genero
+
+- rule: recomendar aventura
+  steps:
+    - intent: gusto_aventura
+    - action: utter_recomendar_aventura
+    - action: utter_preguntar_otro_genero
+
+
+############################################
+# PETICIONES POR PLATAFORMA
+############################################
+- rule: cuando pidan por plataforma, pedir genero
+  steps:
+    - intent: pedir_por_plataforma
+    - action: utter_ask_genero
+
+
+############################################
+# AGRADECIMIENTO
+############################################
+- rule: responder agradecimiento
+  steps:
+    - intent: agradecer
+    - action: utter_de_nada
+
+
+############################################
+# DESPEDIDA
+############################################
+- rule: responder despedida
+  steps:
+    - intent: goodbye
+    - action: utter_goodbye
+
+
+############################################
+# OUT OF SCOPE
+############################################
+- rule: respuesta fuera de alcance
+  steps:
+    - intent: out_of_scope
+    - action: utter_out_of_scope

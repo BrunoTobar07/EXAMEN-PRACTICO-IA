@@ -1,0 +1,275 @@
+version: "3.1"
+
+nlu:
+
+########################################
+# SALUDOS
+########################################
+- intent: greet
+  examples: |
+    - hola
+    - hola, como estas
+    - buenos dias
+    - buenas tardes
+    - buenas noches
+    - que tal
+    - hola asistente
+    - hola bot
+    - hola necesito ayuda
+    - saludos
+    - hola, estoy aqui
+    - hola quisiera una recomendacion
+
+########################################
+# DESPEDIDAS
+########################################
+- intent: goodbye
+  examples: |
+    - adios
+    - chao
+    - hasta luego
+    - nos vemos
+    - gracias, eso es todo
+    - me retiro
+    - cierro aqui
+    - hasta pronto
+
+########################################
+# AGRADECIMIENTOS
+########################################
+- intent: agradecer
+  examples: |
+    - gracias
+    - muchas gracias
+    - te agradezco
+    - perfecto gracias
+    - muy amable
+    - excelente gracias
+    - gracias por la ayuda
+    - ok gracias
+
+########################################
+# PETICIÓN GENERAL DE RECOMENDACIÓN
+########################################
+- intent: pedir_recomendacion
+  examples: |
+    - recomendame una pelicula
+    - que pelicula me recomiendas
+    - quiero ver una pelicula
+    - no se que pelicula ver
+    - necesito una recomendacion
+    - quiero ver algo
+    - dime algo para ver
+    - dame una pelicula
+    - que puedo ver hoy
+    - que puedo ver esta noche
+    - alguna sugerencia de peliculas
+    - peliculas recomendadas
+    - estoy aburrido, que puedo ver
+    - quiero ver algo interesante
+    - dime una buena pelicula
+    - recomendacion de peliculas
+
+########################################
+# PETICIÓN POR PLATAFORMA
+########################################
+- intent: pedir_por_plataforma
+  examples: |
+    - que hay en netflix
+    - alguna pelicula buena en netflix
+    - recomendame algo en netflix
+    - quiero una pelicula que este en netflix
+    - que puedo ver en amazon prime
+    - recomendacion en disney plus
+    - alguna pelicula en hbo
+    - algo para ver en prime video
+
+########################################
+# ACCIÓN
+########################################
+- intent: gusto_accion
+  examples: |
+    - quiero ver accion
+    - algo de accion
+    - peliculas de accion
+    - me gusta la accion
+    - dame una pelicula de accion
+    - algo con peleas
+    - algo con explosiones
+    - quiero adrenalina
+    - dame algo intenso
+    - quiero ver algo emocionante
+    - prefiero accion
+
+########################################
+# COMEDIA
+########################################
+- intent: gusto_comedia
+  examples: |
+    - quiero comedia
+    - peliculas de comedia
+    - algo gracioso
+    - algo que me haga reir
+    - quiero ver algo divertido
+    - recomendame una comedia
+    - me gusta la comedia
+    - prefiero comedia
+    - dime una comedia
+    - una pelicula chistosa
+
+########################################
+# TERROR
+########################################
+- intent: gusto_terror
+  examples: |
+    - quiero terror
+    - peliculas de terror
+    - algo que de miedo
+    - quiero ver algo de miedo
+    - recomendame una pelicula de terror
+    - me gusta el terror
+    - quiero ver una pelicula de miedo
+    - algo que asuste
+    - prefiero terror
+    - peliculas de miedo
+
+########################################
+# CIENCIA FICCIÓN
+########################################
+- intent: gusto_scifi
+  examples: |
+    - quiero ciencia ficcion
+    - peliculas de ciencia ficcion
+    - quiero ver sci fi
+    - algo futurista
+    - algo tecnologico
+    - algo espacial
+    - recomendame una sci fi
+    - me gusta la ciencia ficcion
+    - quiero ver una pelicula futurista
+    - algo con robots
+
+########################################
+# DRAMA
+########################################
+- intent: gusto_drama
+  examples: |
+    - quiero drama
+    - peliculas de drama
+    - algo que me haga llorar
+    - quiero una pelicula con historia fuerte
+    - algo sentimental
+    - algo profundo
+    - recomendame un drama
+    - me gustan los dramas
+    - prefiero drama
+    - dame un drama
+
+########################################
+# ROMANCE
+########################################
+- intent: gusto_romance
+  examples: |
+    - quiero romance
+    - peliculas romanticas
+    - quiero una pelicula de amor
+    - dame algo romantico
+    - recomendame algo romantico
+    - me gusta el romance
+    - algo para ver con mi pareja
+    - prefiero romance
+    - una pelicula romantica
+    - algo de amor
+
+########################################
+# ANIME
+########################################
+- intent: gusto_anime
+  examples: |
+    - quiero anime
+    - peliculas anime
+    - anime para ver
+    - una pelicula japonesa
+    - me gusta el anime
+    - recomendame un anime
+    - quiero ver una pelicula japonesa animada
+    - peliculas de animacion japonesa
+
+########################################
+# FAMILIAR
+########################################
+- intent: gusto_familiar
+  examples: |
+    - quiero algo familiar
+    - peliculas familiares
+    - algo para ver con ninos
+    - pelicula apta para ninos
+    - algo tranquilo para ver en familia
+    - recomendame algo familiar
+    - peliculas para todas las edades
+
+########################################
+# FANTASÍA
+########################################
+- intent: gusto_fantasia
+  examples: |
+    - quiero fantasia
+    - peliculas de fantasia
+    - algo con magia
+    - historias fantasticas
+    - me gusta la fantasia
+    - una pelicula fantastica
+    - recomendame fantasia
+    - algo con criaturas magicas
+
+########################################
+# AVENTURA
+########################################
+- intent: gusto_aventura
+  examples: |
+    - quiero aventura
+    - peliculas de aventura
+    - algo con exploracion
+    - busco una pelicula de aventura
+    - algo con viajes
+    - prefiero aventura
+    - dame una pelicula de aventuras
+
+########################################
+# AFIRMACIONES
+########################################
+- intent: affirm
+  examples: |
+    - si
+    - claro
+    - obviamente
+    - por supuesto
+    - esta bien
+    - correcto
+    - afirmativo
+
+########################################
+# NEGACIONES
+########################################
+- intent: deny
+  examples: |
+    - no
+    - no quiero
+    - mejor no
+    - ahora no
+    - no gracias
+    - no es lo que busco
+
+########################################
+# FUERA DE ALCANCE
+########################################
+- intent: out_of_scope
+  examples: |
+    - quien es el presidente
+    - cuanto es 2 mas 2
+    - dime un chiste
+    - donde queda ecuador
+    - ayudame con matematicas
+    - como cocinar arroz
+    - quiero informacion que no sea de peliculas
+    - eso no tiene que ver con cine

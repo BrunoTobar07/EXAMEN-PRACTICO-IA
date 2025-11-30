@@ -1,0 +1,202 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - pedir_recomendacion
+  - pedir_por_plataforma
+  - gusto_accion
+  - gusto_comedia
+  - gusto_terror
+  - gusto_scifi
+  - gusto_drama
+  - gusto_romance
+  - gusto_anime
+  - gusto_familiar
+  - gusto_fantasia
+  - gusto_aventura
+  - agradecer
+  - affirm
+  - deny
+  - out_of_scope
+
+responses:
+
+  utter_greet:
+    - text: "Hola, puedo ayudarte a elegir una película. ¿Qué buscas ver?"
+    - text: "Bienvenido al recomendador de películas. ¿Qué tipo de película te interesa?"
+    - text: "Hola, ¿te gustaría una recomendación de película?"
+
+  utter_goodbye:
+    - text: "Hasta luego, que disfrutes la película."
+    - text: "Gracias por usar el recomendador. Hasta la próxima."
+    - text: "Nos vemos. Si necesitas otra recomendación, aquí estaré."
+
+  utter_ask_genero:
+    - text: "¿Qué género prefieres? Puedo recomendar acción, comedia, terror, ciencia ficción, drama, romance, anime, familiar, fantasía o aventura."
+    - text: "Claro, ¿de qué género te gustaría la recomendación? acción, comedia, terror, sci-fi, drama, romance, anime, familiar, fantasía o aventura."
+    - text: "Perfecto, dime qué género te interesa: acción, comedia, terror, ciencia ficción, drama, romance, anime, familiar, fantasía o aventura."
+
+  ################### ACCIÓN ###################
+  utter_recomendar_accion:
+    - text: |
+        Recomendaciones de acción:
+        - Mad Max: Fury Road
+        - John Wick
+        - The Raid
+        - Terminator 2
+    - text: |
+        Si buscas acción intensa:
+        - Gladiador
+        - Misión Imposible: Repercusión
+        - Die Hard
+        - Extraction
+
+  ################### COMEDIA ###################
+  utter_recomendar_comedia:
+    - text: |
+        Comedias recomendadas:
+        - Intocable
+        - ¿Qué pasó ayer?
+        - Superbad
+        - Yes Man
+    - text: |
+        Para reírte un buen rato:
+        - Scary Movie
+        - La Gran Apuesta
+        - Ted
+        - El Dictador
+
+  ################### TERROR ###################
+  utter_recomendar_terror:
+    - text: |
+        Películas de terror:
+        - El Conjuro
+        - Hereditary
+        - La Bruja
+        - The Babadook
+    - text: |
+        Recomendaciones de miedo:
+        - It
+        - Actividad Paranormal
+        - REC
+        - Insidious
+
+  ################### CIENCIA FICCIÓN ###################
+  utter_recomendar_scifi:
+    - text: |
+        Ciencia ficción recomendada:
+        - Interestelar
+        - The Matrix
+        - Blade Runner 2049
+        - Arrival
+    - text: |
+        Si te gusta lo futurista:
+        - Duna
+        - Ex-Machina
+        - Minority Report
+        - Gattaca
+
+  ################### DRAMA ###################
+  utter_recomendar_drama:
+    - text: |
+        Dramas recomendados:
+        - La lista de Schindler
+        - Forrest Gump
+        - Milagro en la Celda 7
+        - El Niño de la Pijama a Rayas
+    - text: |
+        Películas profundas:
+        - El Padrino
+        - En Busca de la Felicidad
+        - El Pianista
+        - Manchester by the Sea
+
+  ################### ROMANCE ###################
+  utter_recomendar_romance:
+    - text: |
+        Romance clásico:
+        - Diario de una Pasión
+        - Titanic
+        - Orgullo y Prejuicio
+    - text: |
+        Romance moderno:
+        - La La Land
+        - Call Me By Your Name
+        - A tres metros sobre el cielo
+
+  ################### ANIME ###################
+  utter_recomendar_anime:
+    - text: |
+        Anime recomendado:
+        - Your Name
+        - El Viaje de Chihiro
+        - Weathering With You
+        - A Silent Voice
+    - text: |
+        Opciones de anime:
+        - Akira
+        - Princess Mononoke
+        - Spirited Away
+        - Ghost in the Shell
+
+  ################### FAMILIAR ###################
+  utter_recomendar_familiar:
+    - text: |
+        Películas familiares:
+        - Coco
+        - Toy Story
+        - Frozen
+        - Shrek
+    - text: |
+        Para ver en familia:
+        - Soul
+        - Ratatouille
+        - Encanto
+        - Buscando a Nemo
+
+  ################### FANTASÍA ###################
+  utter_recomendar_fantasia:
+    - text: |
+        Películas de fantasía:
+        - El Señor de los Anillos
+        - Harry Potter
+        - Las Crónicas de Narnia
+    - text: |
+        Más fantasía:
+        - El Hobbit
+        - Stardust
+        - El laberinto del fauno
+
+  ################### AVENTURA ###################
+  utter_recomendar_aventura:
+    - text: |
+        Aventuras recomendadas:
+        - Indiana Jones
+        - Jumanji
+        - Piratas del Caribe
+        - La Momia
+    - text: |
+        Más aventuras:
+        - Jurassic Park
+        - King Kong
+        - Uncharted
+
+  ################### RESPUESTAS GENERALES ###################
+
+  utter_de_nada:
+    - text: "Con gusto."
+    - text: "Cuando necesites algo más, aquí estaré."
+    - text: "Para eso estoy."
+
+  utter_preguntar_otro_genero:
+    - text: "¿Quieres otra recomendación?"
+    - text: "¿Deseas ver opciones de otro género?"
+    - text: "¿Buscas otro tipo de película?"
+
+  utter_out_of_scope:
+    - text: "Lo siento, solo puedo recomendar películas por género o plataforma."
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

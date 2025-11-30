@@ -1,0 +1,20 @@
+{
+  "0": "affirm",
+  "1": "agradecer",
+  "2": "deny",
+  "3": "goodbye",
+  "4": "greet",
+  "5": "gusto_accion",
+  "6": "gusto_anime",
+  "7": "gusto_aventura",
+  "8": "gusto_comedia",
+  "9": "gusto_drama",
+  "10": "gusto_familiar",
+  "11": "gusto_fantasia",
+  "12": "gusto_romance",
+  "13": "gusto_scifi",
+  "14": "gusto_terror",
+  "15": "out_of_scope",
+  "16": "pedir_por_plataforma",
+  "17": "pedir_recomendacion"
+}
